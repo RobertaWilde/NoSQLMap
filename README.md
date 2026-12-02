@@ -144,3 +144,14 @@ $ docker-compose run --remove-orphans nosqlmap \
     --injectSize 4 \
     --injectFormat 2 \
     --doTimeAttack n
+
+### Result de-duplication
+
+Injection points are identified by a parameter fingerprint containing the
+HTTP method, target URL, parameter location, parameter name, and occurrence
+number. Repeated payload checks against the same point are merged into one
+result, while repeated parameter names in different positions remain separate
+findings. The `Vulnerable URLs` / `Possibly Vulnerable URLs` output keeps its
+existing format; an `Injection point evidence` section retains every merged
+request and response-size observation, and the same evidence is written to the
+`--savePath` output.

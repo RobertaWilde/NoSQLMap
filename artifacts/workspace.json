@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid65620",
+  "B": "/home/dev/feedback/uid65620",
+  "sha": "3951b2ccc63986ad0f0754bcafe73f07bca63dec",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "codingo",
+    "repo": "NoSQLMap",
+    "sha": "3951b2ccc63986ad0f0754bcafe73f07bca63dec"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "NoSQLMap",
+    "cloneUrl": "https://github.com/RobertaWilde/NoSQLMap.git"
+  },
+  "at": "2026-12-02T17:28:28.926Z"
+}
